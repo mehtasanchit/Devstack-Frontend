@@ -331,6 +331,20 @@ RAZORPAY_KEY_SECRET=your-razorpay-key-secret</code></pre>
 
       <div class="env-tips">
         <div class="env-tip glass reveal reveal-delay-1" role="note">
+          <span class="env-tip-icon" aria-hidden="true">🗄️</span>
+          <div>
+            <strong>MongoDB Connection URI</strong>
+            <p>Use local <code class="inline-code">mongodb://localhost:27017/dbname</code> for local testing, or a cloud connection string from <a href="https://www.mongodb.com/atlas/database" target="_blank" rel="noopener noreferrer" class="link">MongoDB Atlas</a> for production.</p>
+          </div>
+        </div>
+        <div class="env-tip glass reveal reveal-delay-2" role="note">
+          <span class="env-tip-icon" aria-hidden="true">🔑</span>
+          <div>
+            <strong>Generate secure JWT_SECRET</strong>
+            <p>Generate a secure random secret by running: <code class="inline-code">node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"</code> in your terminal.</p>
+          </div>
+        </div>
+        <div class="env-tip glass reveal reveal-delay-3" role="note">
           <span class="env-tip-icon" aria-hidden="true">💡</span>
           <div>
             <strong>Gmail App Password</strong>
@@ -345,6 +359,20 @@ RAZORPAY_KEY_SECRET=your-razorpay-key-secret</code></pre>
           </div>
         </div>
         <div class="env-tip glass reveal reveal-delay-3" role="note">
+          <span class="env-tip-icon" aria-hidden="true">💳</span>
+          <div>
+            <strong>Stripe API Keys</strong>
+            <p>Log in to the <a href="https://dashboard.stripe.com" target="_blank" rel="noopener noreferrer" class="link">Stripe Dashboard</a>, switch to <strong>Test Mode</strong>, and navigate to <strong>Developers &gt; API Keys</strong> to find your Publishable and Secret keys.</p>
+          </div>
+        </div>
+        <div class="env-tip glass reveal reveal-delay-1" role="note">
+          <span class="env-tip-icon" aria-hidden="true">🇮🇳</span>
+          <div>
+            <strong>Razorpay API Keys</strong>
+            <p>Log in to the <a href="https://dashboard.razorpay.com" target="_blank" rel="noopener noreferrer" class="link">Razorpay Dashboard</a>, switch to <strong>Test Mode</strong>, and navigate to <strong>Account &amp; Settings &gt; API Keys</strong> to generate your Key ID and Secret.</p>
+          </div>
+        </div>
+        <div class="env-tip glass reveal reveal-delay-2" role="note">
           <span class="env-tip-icon" aria-hidden="true">🔒</span>
           <div>
             <strong>Never Commit .env</strong>
